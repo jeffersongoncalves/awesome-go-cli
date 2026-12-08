@@ -2,14 +2,15 @@
 
 # 🐹 Awesome Go CLI Projects
 
-> Command-line tools and server agents built in **Go**, shipped as static binaries on GitHub Releases.
+> Command-line tools, desktop apps and server agents built in **Go**, shipped as binaries on GitHub Releases.
 
-**1** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**2** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 | Project | Release | Downloads | Stars |
 |:--|:--:|:--:|:--:|
+| [**Fleet**](https://github.com/jeffersongoncalves/fleet) | — | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/fleet/total?style=flat-square) | — |
 | [**Scanner Guard Agent**](https://github.com/jeffersongoncalves/scanner-guard-agent) | `2.23.1` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/scanner-guard-agent/total?style=flat-square) | ⭐ 3 |
 
 ---
 
-<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-07. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>
+<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-08. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>
