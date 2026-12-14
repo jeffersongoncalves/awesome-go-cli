@@ -9,8 +9,8 @@
 | Project | Release | Downloads | Stars |
 |:--|:--:|:--:|:--:|
 | [**Fleet**](https://github.com/jeffersongoncalves/fleet) | `0.1.4` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/fleet/total?style=flat-square) | ⭐ 1 |
-| [**Scanner Guard Agent**](https://github.com/jeffersongoncalves/scanner-guard-agent) | `2.23.1` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/scanner-guard-agent/total?style=flat-square) | ⭐ 3 |
+| [**Scanner Guard Agent**](https://github.com/jeffersongoncalves/scanner-guard-agent) | `2.23.1` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/scanner-guard-agent/total?style=flat-square) | ⭐ 4 |
 
 ---
 
-<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-13. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>
+<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-14. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>
